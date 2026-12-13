@@ -1,0 +1,2031 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A self-paced Python curriculum by Abhinay Pratap Singh with 30 searchable lessons, exercises and progress saved on this device." />
+  <title>Beginner → Builder | Python Roadmap by Abhinay</title>
+
+  <link rel="canonical" href="https://abhinayps.me/PythonRoadmap/" />
+  <link rel="icon" href="/favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="page-enter">
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">{</span>
+      <span class="logo-text">py</span>
+      <span class="logo-bracket">}</span>
+    </div>
+    <div class="nav-links">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#roadmap" class="nav-link">Roadmap</a>
+      <a href="/#project-collection" class="nav-link">Portfolio</a>
+      <a href="#connect" class="nav-link">Connect</a>
+    </div>
+    <div class="nav-pill">
+      <span class="nav-status"></span>
+      <span>30 lessons</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav-overlay" id="mobileNav" inert>
+    <a href="#about" class="mobile-nav-link">About</a>
+    <a href="#roadmap" class="mobile-nav-link">Roadmap</a>
+    <a href="/#project-collection" class="mobile-nav-link">Portfolio</a>
+    <a href="#connect" class="mobile-nav-link">Connect</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="hero-eyebrow">
+      <span class="badge">🐍 Python Roadmap</span>
+      <span class="badge-line"></span>
+      <span class="badge-sub">30 self-paced lessons</span>
+    </div>
+    <h1 class="hero-title">
+      <span class="line-1">Python,</span>
+      <span class="line-2">Explained While</span>
+      <span class="line-3">Learning.</span>
+    </h1>
+    <p class="hero-sub"><span id="heroGreeting">Hey there!</span> Not a guru. Not a tutorial channel. A CSE student who refused to be confused and
+      started writing everything down.</p>
+    <div class="hero-actions">
+      <a href="#roadmap" class="btn-primary">Start Learning ↓</a>
+      <a href="https://github.com/abhinayhoon/PythonRoadmap" class="btn-ghost">Source code</a>
+    </div>
+    <!-- Floating Code Preview -->
+    <div class="hero-code-card">
+      <div class="code-card-header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="code-filename">day_01.py</span>
+      </div>
+      <div class="code-card-body">
+        <pre><code># Your first Python program
+print("Hello, world")</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <div class="about-tag">// about the builder</div>
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="about-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-inner">A</div>
+          </div>
+        </div>
+        <div class="about-right">
+          <p class="about-intro">
+            Computer science undergrad. AI/ML enthusiast. Problem solver. Builder.
+          </p>
+          <h2>Hey, I'm Abhinay.</h2>
+          <p>
+            I'm a computer science undergrad at Graphic Era Hill University, deeply invested in AI/ML and building
+            systems.
+          </p>
+          <p>
+            I created this interactive roadmap to guide beginners through Python, from fundamentals to advanced
+            concepts.
+          </p>
+          <p class="about-note">Build smart. Ship fast. Keep learning.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Progress Bar -->
+  <div class="progress-track" id="roadmap">
+    <div class="progress-inner">
+      <span class="progress-label">Your Progress</span>
+      <div class="progress-bar-wrap">
+        <div class="progress-bar-fill" id="progressFill"></div>
+      </div>
+      <span class="progress-count" id="progressCount">0 / 30 days</span>
+    </div>
+  </div>
+
+  <!-- Search Bar -->
+  <div class="search-section">
+    <div class="search-container">
+      <span class="search-icon">⌕</span>
+      <input type="text" id="searchInput" placeholder="Search any topic - loops, OOP, Day 10, APIs..."
+        autocomplete="off" />
+      <button class="search-clear" id="searchClear" aria-label="Clear search">✕</button>
+      <span class="search-shortcut">⌘K</span>
+    </div>
+  </div>
+
+  <!-- Days Grid / Accordion -->
+  <main class="roadmap-main">
+    <p id="noLessons" role="status" hidden>No lessons match this search.</p>
+    <div class="days-container" id="daysContainer">
+
+      <!-- DAY 1 -->
+      <div class="day-block" data-day="1" data-tags="python intro print output">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-1">
+          <div class="day-left">
+            <span class="day-number">01</span>
+            <div class="day-info">
+              <span class="day-title">What is Python?</span>
+              <span class="day-meta">intro, print, mental model</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 1 complete" aria-pressed="false" data-day="1">○</button>
+        </div>
+        <div class="day-panel" id="lesson-1" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">🐍</div>
+              <div>
+                <h4>What is Python?</h4>
+                <p>Python is a <strong>programming language</strong> - it lets humans write logical instructions that
+                  computers can understand and execute. Think of it as the translator between your ideas and machine
+                  operations.</p>
+              </div>
+            </div>
+
+            <h4 class="section-heading">Your first Python program</h4>
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn" data-code='print("Hello, world")'>Copy</button>
+              </div>
+              <pre><code><span class="kw">print</span>(<span class="str">"Hello, world"</span>)</code></pre>
+            </div>
+
+            <div class="explain-box">
+              <span class="explain-tag">Explanation</span>
+              <p><code>print()</code> is a built-in function that displays whatever you put inside it on screen. It's
+                how Python talks back to you.</p>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>Mental model:</strong> Python reads code line by line, top to bottom - like reading a recipe.
+                Each line is one instruction.</p>
+            </div>
+
+            <div class="try-it">
+              <h4>Try it yourself</h4>
+              <p>Change <code>"Hello, world"</code> to your own name. Watch what prints. That's literally how 90% of
+                debugging starts - change one thing, see what happens.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 2 -->
+      <div class="day-block" data-day="2" data-tags="variables data types string int float bool">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-2">
+          <div class="day-left">
+            <span class="day-number">02</span>
+            <div class="day-info">
+              <span class="day-title">Variables & Data Types</span>
+              <span class="day-meta">string · int · float · bool</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 2 complete" aria-pressed="false" data-day="2">○</button>
+        </div>
+        <div class="day-panel" id="lesson-2" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">📦</div>
+              <div>
+                <h4>Variables = Labeled Boxes</h4>
+                <p>Variables let programs <strong>remember information</strong>. Think of them as labeled boxes - you
+                  name the box, put something in it, and reference it later.</p>
+              </div>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="var">name</span> = <span class="str">"Alex"</span>       <span class="comment"># string - text</span>
+<span class="var">age</span> = <span class="num">18</span>           <span class="comment"># int - whole number</span>
+<span class="var">height</span> = <span class="num">5.9</span>       <span class="comment"># float - decimal</span>
+<span class="var">is_student</span> = <span class="kw">True</span>  <span class="comment"># bool - True/False</span></code></pre>
+            </div>
+
+            <div class="type-cards">
+              <div class="type-card">
+                <span class="type-badge str-badge">str</span>
+                <span>"Hello"</span>
+                <span class="type-desc">text, names, messages</span>
+              </div>
+              <div class="type-card">
+                <span class="type-badge int-badge">int</span>
+                <span>42</span>
+                <span class="type-desc">whole numbers</span>
+              </div>
+              <div class="type-card">
+                <span class="type-badge float-badge">float</span>
+                <span>3.14</span>
+                <span class="type-desc">decimals</span>
+              </div>
+              <div class="type-card">
+                <span class="type-badge bool-badge">bool</span>
+                <span>True</span>
+                <span class="type-desc">yes or no logic</span>
+              </div>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>Mental model:</strong> Python automatically figures out the type from the value. You don't need
+                to declare "this is a string" - Python's smart like that.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 3 -->
+      <div class="day-block" data-day="3" data-tags="input type conversion int float">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-3">
+          <div class="day-left">
+            <span class="day-number">03</span>
+            <div class="day-info">
+              <span class="day-title">Input & Type Conversion</span>
+              <span class="day-meta">input() · int() · float()</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 3 complete" aria-pressed="false" data-day="3">○</button>
+        </div>
+        <div class="day-panel" id="lesson-3" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">⌨️</div>
+              <div>
+                <h4>Making Programs Interactive</h4>
+                <p>Programs become useful when users can actually talk to them. <code>input()</code> pauses the program
+                  and waits for the user to type something.</p>
+              </div>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="var">name</span> = <span class="kw">input</span>(<span class="str">"What's your name? "</span>)
+<span class="kw">print</span>(<span class="str">"Hello,"</span>, <span class="var">name</span>)</code></pre>
+            </div>
+
+            <div class="warn-box">
+              <span class="warn-icon">⚠️</span>
+              <p><strong>Heads up:</strong> <code>input()</code> ALWAYS returns a string - even if the user types a
+                number. You'll need to convert it.</p>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="var">age</span> = <span class="kw">int</span>(<span class="kw">input</span>(<span class="str">"Enter your age: "</span>))
+<span class="kw">print</span>(<span class="str">"Next year you'll be"</span>, <span class="var">age</span> + <span class="num">1</span>)</code></pre>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>Mental model:</strong> <code>int()</code> is a wrapper - it takes whatever's inside and
+                converts it. Wrap <code>input()</code> inside <code>int()</code> when you need numbers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 4 -->
+      <div class="day-block" data-day="4" data-tags="conditions if else elif logic decision">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-4">
+          <div class="day-left">
+            <span class="day-number">04</span>
+            <div class="day-info">
+              <span class="day-title">Conditions (if / else)</span>
+              <span class="day-meta">if · elif · else · indentation</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 4 complete" aria-pressed="false" data-day="4">○</button>
+        </div>
+        <div class="day-panel" id="lesson-4" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">🔀</div>
+              <div>
+                <h4>Programs That Think</h4>
+                <p>Without conditions, a program runs exactly the same every time. Conditions let programs make
+                  decisions - different paths for different situations.</p>
+              </div>
+            </div>
+
+            <div class="analogy-box">
+              <span class="analogy-tag">Real Life Analogy</span>
+              <p>🌧️ If it's raining → take umbrella<br>☀️ Else → you're fine without one</p>
+              <p>Python works the exact same way.</p>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="var">age</span> = <span class="num">18</span>
+
+<span class="kw">if</span> <span class="var">age</span> >= <span class="num">18</span>:
+    <span class="kw">print</span>(<span class="str">"You can vote"</span>)
+<span class="kw">elif</span> <span class="var">age</span> >= <span class="num">16</span>:
+    <span class="kw">print</span>(<span class="str">"Almost there"</span>)
+<span class="kw">else</span>:
+    <span class="kw">print</span>(<span class="str">"Too young to vote"</span>)</code></pre>
+            </div>
+
+            <div class="warn-box">
+              <span class="warn-icon">📐</span>
+              <p><strong>Indentation is NOT optional.</strong> Python uses spaces to know which code belongs inside an
+                if block. 4 spaces = standard. Get this wrong = error.</p>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>Mental model:</strong> Think of <code>if</code> as a question. Is this true? Yes → do this. No
+                → check the next option. Still no → do the fallback.</p>
+            </div>
+
+            <div class="try-it">
+              <h4>Mini Practice</h4>
+              <p>Create a variable <code>marks</code>. If marks ≥ 90 → "A grade", ≥ 75 → "B grade", ≥ 40 → "Pass", else
+                → "Fail".</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 5 -->
+      <div class="day-block" data-day="5" data-tags="loops for while range iteration">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-5">
+          <div class="day-left">
+            <span class="day-number">05</span>
+            <div class="day-info">
+              <span class="day-title">Loops (for & while)</span>
+              <span class="day-meta">for · while · range · infinite loops</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 5 complete" aria-pressed="false" data-day="5">○</button>
+        </div>
+        <div class="day-panel" id="lesson-5" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">🔁</div>
+              <div>
+                <h4>Stop Repeating Yourself</h4>
+                <p>Imagine printing numbers 1–100. You could write 100 print statements... or write a loop that does it
+                  in 2 lines. Loops are one of the most powerful things in programming.</p>
+              </div>
+            </div>
+
+            <h4 class="section-heading">The for loop - when you know how many times</h4>
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">for</span> <span class="var">i</span> <span class="kw">in</span> <span class="kw">range</span>(<span class="num">1</span>, <span class="num">6</span>):
+    <span class="kw">print</span>(<span class="var">i</span>)  <span class="comment"># prints 1 2 3 4 5</span></code></pre>
+            </div>
+
+            <h4 class="section-heading">The while loop - when you don't know how many times</h4>
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="var">count</span> = <span class="num">1</span>
+
+<span class="kw">while</span> <span class="var">count</span> <= <span class="num">5</span>:
+    <span class="kw">print</span>(<span class="var">count</span>)
+    <span class="var">count</span> += <span class="num">1</span>  <span class="comment"># IMPORTANT: always update the condition!</span></code></pre>
+            </div>
+
+            <div class="warn-box">
+              <span class="warn-icon">💀</span>
+              <p><strong>Infinite Loop Alert:</strong> If you forget to update the condition in a while loop, it runs
+                forever and freezes your program. Use Ctrl+C to kill it.</p>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>for loop:</strong> "Do this exactly N times" · <strong>while loop:</strong> "Keep doing this
+                until something changes"</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 6 -->
+      <div class="day-block" data-day="6" data-tags="functions def return parameters reuse">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-6">
+          <div class="day-left">
+            <span class="day-number">06</span>
+            <div class="day-info">
+              <span class="day-title">Functions</span>
+              <span class="day-meta">def · parameters · return · reusability</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 6 complete" aria-pressed="false" data-day="6">○</button>
+        </div>
+        <div class="day-panel" id="lesson-6" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">🔧</div>
+              <div>
+                <h4>Write Once, Use Anywhere</h4>
+                <p>Functions let you group code into a reusable block. Instead of copy-pasting logic everywhere, you
+                  write it once, name it, and call it whenever needed.</p>
+              </div>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">def</span> <span class="fn">greet</span>(<span class="var">name</span>):
+    <span class="kw">print</span>(<span class="str">f"Hey {<span class="var">name</span>}, welcome!"</span>)
+
+<span class="fn">greet</span>(<span class="str">"Alex"</span>)   <span class="comment"># Hey Alex, welcome!</span>
+<span class="fn">greet</span>(<span class="str">"Sam"</span>)    <span class="comment"># Hey Sam, welcome!</span></code></pre>
+            </div>
+
+            <h4 class="section-heading">Functions that give back values</h4>
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">def</span> <span class="fn">add</span>(<span class="var">a</span>, <span class="var">b</span>):
+    <span class="kw">return</span> <span class="var">a</span> + <span class="var">b</span>
+
+<span class="var">result</span> = <span class="fn">add</span>(<span class="num">3</span>, <span class="num">5</span>)
+<span class="kw">print</span>(<span class="var">result</span>)  <span class="comment"># 8</span></code></pre>
+            </div>
+
+            <div class="explain-box">
+              <span class="explain-tag">print vs return</span>
+              <p><code>print()</code> just shows the value on screen - it doesn't give it back. <code>return</code>
+                sends the value back to wherever the function was called from, so you can actually use it.</p>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>Mental model:</strong> A function is a machine. You put stuff in (parameters), it processes
+                them, and optionally gives back a result (return).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 7 -->
+      <div class="day-block" data-day="7" data-tags="lists arrays append remove len index mutable">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-7">
+          <div class="day-left">
+            <span class="day-number">07</span>
+            <div class="day-info">
+              <span class="day-title">Lists</span>
+              <span class="day-meta">index · append · remove · len · loops</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 7 complete" aria-pressed="false" data-day="7">○</button>
+        </div>
+        <div class="day-panel" id="lesson-7" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">📋</div>
+              <div>
+                <h4>Storing Multiple Values</h4>
+                <p>One variable storing one value gets old fast. Lists let you store multiple values in one place - like
+                  a shopping list but in code.</p>
+              </div>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="var">fruits</span> = [<span class="str">"apple"</span>, <span class="str">"banana"</span>, <span class="str">"mango"</span>]
+
+<span class="comment"># Access by index (starts at 0!)</span>
+<span class="kw">print</span>(<span class="var">fruits</span>[<span class="num">0</span>])  <span class="comment"># apple</span>
+<span class="kw">print</span>(<span class="var">fruits</span>[<span class="num">2</span>])  <span class="comment"># mango</span>
+
+<span class="comment"># Common operations</span>
+<span class="var">fruits</span>.<span class="fn">append</span>(<span class="str">"grape"</span>)   <span class="comment"># adds to end</span>
+<span class="var">fruits</span>.<span class="fn">remove</span>(<span class="str">"banana"</span>) <span class="comment"># removes by value</span>
+<span class="kw">print</span>(<span class="kw">len</span>(<span class="var">fruits</span>))       <span class="comment"># count of items</span></code></pre>
+            </div>
+
+            <h4 class="section-heading">Loop through a list</h4>
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">for</span> <span class="var">fruit</span> <span class="kw">in</span> <span class="var">fruits</span>:
+    <span class="kw">print</span>(<span class="var">fruit</span>)  <span class="comment"># prints each item</span></code></pre>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>Mental model:</strong> A list is like a row of numbered boxes. Box 0, Box 1, Box 2... Each has
+                a position (index) and a value. Lists are mutable - you can change what's inside.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 8 -->
+      <div class="day-block" data-day="8" data-tags="tuples sets immutable unique duplicates">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-8">
+          <div class="day-left">
+            <span class="day-number">08</span>
+            <div class="day-info">
+              <span class="day-title">Tuples & Sets</span>
+              <span class="day-meta">immutable · unique · ordered vs unordered</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 8 complete" aria-pressed="false" data-day="8">○</button>
+        </div>
+        <div class="day-panel" id="lesson-8" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">🔒</div>
+              <div>
+                <h4>When Lists Aren't Enough</h4>
+                <p>Sometimes you want data that <strong>can't change</strong> (tuple) or data that <strong>auto-removes
+                    duplicates</strong> (set). Python has you covered.</p>
+              </div>
+            </div>
+
+            <div class="compare-grid">
+              <div class="compare-card">
+                <h5>Tuple ()</h5>
+                <div class="code-block">
+                  <div class="code-header"><span class="lang-tag">python</span><button class="copy-btn">Copy</button>
+                  </div>
+                  <pre><code><span class="var">coords</span> = (<span class="num">10</span>, <span class="num">20</span>)
+<span class="kw">print</span>(<span class="var">coords</span>[<span class="num">0</span>]) <span class="comment"># 10</span>
+<span class="comment"># coords[0] = 99  ← ERROR!</span></code></pre>
+                </div>
+                <p>Ordered, immutable. Use for fixed data like GPS coords, days of week.</p>
+              </div>
+              <div class="compare-card">
+                <h5>Set {}</h5>
+                <div class="code-block">
+                  <div class="code-header"><span class="lang-tag">python</span><button class="copy-btn">Copy</button>
+                  </div>
+                  <pre><code><span class="var">nums</span> = {<span class="num">1</span>, <span class="num">2</span>, <span class="num">3</span>, <span class="num">3</span>, <span class="num">3</span>}
+<span class="kw">print</span>(<span class="var">nums</span>) <span class="comment"># {1, 2, 3}</span>
+<span class="comment"># duplicates auto-removed!</span></code></pre>
+                </div>
+                <p>Unordered, unique values. Great for membership checks and deduplication.</p>
+              </div>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>List:</strong> Ordered, changeable, duplicates OK · <strong>Tuple:</strong> Ordered, frozen ·
+                <strong>Set:</strong> Unordered, no duplicates</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 9 -->
+      <div class="day-block" data-day="9" data-tags="dictionaries key value pairs dict">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-9">
+          <div class="day-left">
+            <span class="day-number">09</span>
+            <div class="day-info">
+              <span class="day-title">Dictionaries</span>
+              <span class="day-meta">key-value · dict · .keys() · .values()</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 9 complete" aria-pressed="false" data-day="9">○</button>
+        </div>
+        <div class="day-panel" id="lesson-9" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">📖</div>
+              <div>
+                <h4>Data with Meaning</h4>
+                <p>Lists access data by position. Dictionaries access data by <strong>meaning</strong>. Instead of
+                  <code>data[0]</code>, you write <code>data["name"]</code>. Way more intuitive.</p>
+              </div>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="var">student</span> = {
+    <span class="str">"name"</span>: <span class="str">"Alex"</span>,
+    <span class="str">"age"</span>: <span class="num">18</span>,
+    <span class="str">"is_student"</span>: <span class="kw">True</span>
+}
+
+<span class="kw">print</span>(<span class="var">student</span>[<span class="str">"name"</span>])   <span class="comment"># Alex</span>
+
+<span class="comment"># Add/update</span>
+<span class="var">student</span>[<span class="str">"city"</span>] = <span class="str">"Delhi"</span>
+<span class="var">student</span>[<span class="str">"age"</span>] = <span class="num">19</span>
+
+<span class="comment"># Remove</span>
+<span class="var">student</span>.<span class="fn">pop</span>(<span class="str">"city"</span>)
+
+<span class="comment"># Loop through</span>
+<span class="kw">for</span> <span class="var">key</span>, <span class="var">val</span> <span class="kw">in</span> <span class="var">student</span>.<span class="fn">items</span>():
+    <span class="kw">print</span>(<span class="var">key</span>, <span class="str">":"</span>, <span class="var">val</span>)</code></pre>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>Mental model:</strong> A dictionary is like a labeled filing cabinet. Each drawer (key) has
+                exactly one item (value). You find things by their label, not their position.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 10 -->
+      <div class="day-block" data-day="10" data-tags="strings text upper lower replace fstring format">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-10">
+          <div class="day-left">
+            <span class="day-number">10</span>
+            <div class="day-info">
+              <span class="day-title">Strings (Text in Python)</span>
+              <span class="day-meta">indexing · methods · f-strings · slicing</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 10 complete" aria-pressed="false" data-day="10">○</button>
+        </div>
+        <div class="day-panel" id="lesson-10" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">✍️</div>
+              <div>
+                <h4>Text is Everywhere</h4>
+                <p>Names, messages, passwords, emails, file content - real programs deal with text constantly. Python
+                  has a ton of built-in string tools.</p>
+              </div>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="var">text</span> = <span class="str">"python programming"</span>
+
+<span class="comment"># Methods - return new strings, don't change original</span>
+<span class="kw">print</span>(<span class="var">text</span>.<span class="fn">upper</span>())      <span class="comment"># PYTHON PROGRAMMING</span>
+<span class="kw">print</span>(<span class="var">text</span>.<span class="fn">capitalize</span>()) <span class="comment"># Python programming</span>
+<span class="kw">print</span>(<span class="var">text</span>.<span class="fn">replace</span>(<span class="str">"python"</span>, <span class="str">"js"</span>))
+
+<span class="comment"># f-strings - the modern way to embed variables</span>
+<span class="var">name</span> = <span class="str">"Alex"</span>
+<span class="var">age</span> = <span class="num">18</span>
+<span class="kw">print</span>(<span class="str">f"My name is {<span class="var">name</span>} and I'm {<span class="var">age</span>}"</span>)
+
+<span class="comment"># Checking</span>
+<span class="var">email</span> = <span class="str">"user@gmail.com"</span>
+<span class="kw">print</span>(<span class="str">"@"</span> <span class="kw">in</span> <span class="var">email</span>)  <span class="comment"># True</span></code></pre>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>Mental model:</strong> A string is like a read-only list of characters. You can inspect, slice,
+                and transform it - but the original stays unchanged (strings are immutable).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- REVISION BLOCK -->
+      <div class="day-block revision-block" data-day="rev" data-tags="revision review day 1 to 10 summary">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-11">
+          <div class="day-left">
+            <span class="day-number" style="color: var(--accent-gold)">✦</span>
+            <div class="day-info">
+              <span class="day-title">Quick Revision: Day 1–10</span>
+              <span class="day-meta">everything so far · the big picture</span>
+            </div>
+          </div>
+          <div class="day-right">
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <div class="day-panel">
+          <div class="panel-content">
+            <div class="revision-grid">
+              <div class="rev-card"><span class="rev-num">01</span>
+                <h5>What is Python</h5>
+                <p>print() · top-to-bottom execution · human → machine</p>
+              </div>
+              <div class="rev-card"><span class="rev-num">02</span>
+                <h5>Variables & Types</h5>
+                <p>str · int · float · bool · auto type detection</p>
+              </div>
+              <div class="rev-card"><span class="rev-num">03</span>
+                <h5>Input & Conversion</h5>
+                <p>input() returns string · int() · float() to convert</p>
+              </div>
+              <div class="rev-card"><span class="rev-num">04</span>
+                <h5>Conditions</h5>
+                <p>if · elif · else · indentation is mandatory</p>
+              </div>
+              <div class="rev-card"><span class="rev-num">05</span>
+                <h5>Loops</h5>
+                <p>for = fixed · while = until condition fails · infinite = bad</p>
+              </div>
+              <div class="rev-card"><span class="rev-num">06</span>
+                <h5>Functions</h5>
+                <p>def · parameters · return · print ≠ return</p>
+              </div>
+              <div class="rev-card"><span class="rev-num">07</span>
+                <h5>Lists</h5>
+                <p>ordered · mutable · index from 0 · append/remove/len</p>
+              </div>
+              <div class="rev-card"><span class="rev-num">08</span>
+                <h5>Tuples & Sets</h5>
+                <p>tuple = immutable · set = unique values only</p>
+              </div>
+              <div class="rev-card"><span class="rev-num">09</span>
+                <h5>Dictionaries</h5>
+                <p>key-value pairs · access by key, not index</p>
+              </div>
+              <div class="rev-card"><span class="rev-num">10</span>
+                <h5>Strings</h5>
+                <p>immutable · f-strings · upper/lower/replace/in</p>
+              </div>
+            </div>
+            <div class="mental-model" style="margin-top:24px">
+              <span class="mm-icon">🎯</span>
+              <p><strong>Big Picture:</strong> By Day 10, you understand flow control, data storage, decision-making,
+                loops, and text manipulation. That's the entire foundation of programming.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 11 -->
+      <div class="day-block" data-day="11" data-tags="file handling read write append open close with">
+        <button class="day-toggle">
+          <div class="day-left">
+            <span class="day-number">11</span>
+            <div class="day-info">
+              <span class="day-title">File Handling</span>
+              <span class="day-meta">open · read · write · append · with statement</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 11 complete" aria-pressed="false" data-day="11">○</button>
+        </div>
+        <div class="day-panel" id="lesson-11" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">💾</div>
+              <div>
+                <h4>Making Data Survive</h4>
+                <p>Every variable you create lives only while the program runs. Files let your data persist - even after
+                  the program closes.</p>
+              </div>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="comment"># The clean way - with statement auto-closes the file</span>
+<span class="kw">with</span> <span class="kw">open</span>(<span class="str">"notes.txt"</span>, <span class="str">"w"</span>) <span class="kw">as</span> <span class="var">f</span>:
+    <span class="var">f</span>.<span class="fn">write</span>(<span class="str">"Hello from Python!"</span>)
+
+<span class="kw">with</span> <span class="kw">open</span>(<span class="str">"notes.txt"</span>, <span class="str">"r"</span>) <span class="kw">as</span> <span class="var">f</span>:
+    <span class="var">content</span> = <span class="var">f</span>.<span class="fn">read</span>()
+    <span class="kw">print</span>(<span class="var">content</span>)
+
+<span class="kw">with</span> <span class="kw">open</span>(<span class="str">"notes.txt"</span>, <span class="str">"a"</span>) <span class="kw">as</span> <span class="var">f</span>:
+    <span class="var">f</span>.<span class="fn">write</span>(<span class="str">"\nAdded a new line"</span>)</code></pre>
+            </div>
+
+            <div class="type-cards">
+              <div class="type-card"><span class="type-badge str-badge">"r"</span><span>Read</span><span
+                  class="type-desc">file must exist</span></div>
+              <div class="type-card"><span class="type-badge int-badge">"w"</span><span>Write</span><span
+                  class="type-desc">overwrites everything</span></div>
+              <div class="type-card"><span class="type-badge float-badge">"a"</span><span>Append</span><span
+                  class="type-desc">adds to end</span></div>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>Mental model:</strong> A file is a notebook on disk. Your program opens it, reads or writes,
+                then closes it. Always use <code>with</code> - it handles closing automatically.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 12 -->
+      <div class="day-block" data-day="12" data-tags="error handling try except finally ValueError crash">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-12">
+          <div class="day-left">
+            <span class="day-number">12</span>
+            <div class="day-info">
+              <span class="day-title">Error Handling</span>
+              <span class="day-meta">try · except · else · finally · crash prevention</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 12 complete" aria-pressed="false" data-day="12">○</button>
+        </div>
+        <div class="day-panel" id="lesson-12" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">🛡️</div>
+              <div>
+                <h4>Don't Let Programs Crash</h4>
+                <p>Without error handling, one bad input kills the whole program. With it, you catch problems and
+                  respond gracefully instead of exploding.</p>
+              </div>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">try</span>:
+    <span class="var">num</span> = <span class="kw">int</span>(<span class="kw">input</span>(<span class="str">"Enter a number: "</span>))
+    <span class="kw">print</span>(<span class="num">10</span> / <span class="var">num</span>)
+
+<span class="kw">except</span> <span class="var">ValueError</span>:
+    <span class="kw">print</span>(<span class="str">"That wasn't a number!"</span>)
+
+<span class="kw">except</span> <span class="var">ZeroDivisionError</span>:
+    <span class="kw">print</span>(<span class="str">"Can't divide by zero"</span>)
+
+<span class="kw">else</span>:
+    <span class="kw">print</span>(<span class="str">"All good!"</span>)  <span class="comment"># runs if no error</span>
+
+<span class="kw">finally</span>:
+    <span class="kw">print</span>(<span class="str">"Done either way"</span>)  <span class="comment"># always runs</span></code></pre>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>Mental model:</strong> <code>try</code> = "attempt this carefully" · <code>except</code> = "if
+                it breaks, do this instead" · <code>finally</code> = "always do this regardless"</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 13 -->
+      <div class="day-block" data-day="13" data-tags="modules imports import from math random">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-13">
+          <div class="day-left">
+            <span class="day-number">13</span>
+            <div class="day-info">
+              <span class="day-title">Modules & Imports</span>
+              <span class="day-meta">import · from · as · built-in · custom modules</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 13 complete" aria-pressed="false" data-day="13">○</button>
+        </div>
+        <div class="day-panel" id="lesson-13" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">📦</div>
+              <div>
+                <h4>Don't Reinvent the Wheel</h4>
+                <p>Python comes with thousands of pre-built modules. Instead of writing everything from scratch, you
+                  import what you need and use it instantly.</p>
+              </div>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">import</span> <span class="var">math</span>
+<span class="kw">import</span> <span class="var">random</span>
+
+<span class="kw">print</span>(<span class="var">math</span>.<span class="fn">sqrt</span>(<span class="num">16</span>))     <span class="comment"># 4.0</span>
+<span class="kw">print</span>(<span class="var">math</span>.<span class="fn">pi</span>)          <span class="comment"># 3.14159...</span>
+<span class="kw">print</span>(<span class="var">random</span>.<span class="fn">randint</span>(<span class="num">1</span>, <span class="num">10</span>))  <span class="comment"># random number</span>
+
+<span class="comment"># Import specific things</span>
+<span class="kw">from</span> <span class="var">math</span> <span class="kw">import</span> <span class="fn">sqrt</span>
+<span class="kw">print</span>(<span class="fn">sqrt</span>(<span class="num">25</span>))  <span class="comment"># no "math." needed</span>
+
+<span class="comment"># Alias (rename on import)</span>
+<span class="kw">import</span> <span class="var">math</span> <span class="kw">as</span> <span class="var">m</span>
+<span class="kw">print</span>(<span class="var">m</span>.<span class="fn">sqrt</span>(<span class="num">9</span>))</code></pre>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>Mental model:</strong> A module is a toolbox. Import it, then use the tools inside. Python's
+                standard library is massive - you rarely need to build things from scratch.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 14 -->
+      <div class="day-block" data-day="14" data-tags="json javascript object notation dumps loads api data">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-14">
+          <div class="day-left">
+            <span class="day-number">14</span>
+            <div class="day-info">
+              <span class="day-title">Working with JSON</span>
+              <span class="day-meta">json · dumps · loads · load · dump · APIs</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 14 complete" aria-pressed="false" data-day="14">○</button>
+        </div>
+        <div class="day-panel" id="lesson-14" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">🔄</div>
+              <div>
+                <h4>The Universal Data Language</h4>
+                <p>JSON is how apps talk to each other. Every API returns JSON. Every config file uses JSON. Python
+                  dictionaries look almost identical to it - conversion is easy.</p>
+              </div>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">import</span> <span class="var">json</span>
+
+<span class="var">data</span> = {<span class="str">"name"</span>: <span class="str">"Alex"</span>, <span class="str">"age"</span>: <span class="num">18</span>}
+
+<span class="comment"># Python → JSON string</span>
+<span class="var">json_str</span> = <span class="var">json</span>.<span class="fn">dumps</span>(<span class="var">data</span>)
+<span class="kw">print</span>(<span class="var">json_str</span>)  <span class="comment"># '{"name": "Alex", "age": 18}'</span>
+
+<span class="comment"># JSON string → Python dict</span>
+<span class="var">back</span> = <span class="var">json</span>.<span class="fn">loads</span>(<span class="var">json_str</span>)
+<span class="kw">print</span>(<span class="var">back</span>[<span class="str">"name"</span>])  <span class="comment"># Alex</span>
+
+<span class="comment"># Save to file</span>
+<span class="kw">with</span> <span class="kw">open</span>(<span class="str">"data.json"</span>, <span class="str">"w"</span>) <span class="kw">as</span> <span class="var">f</span>:
+    <span class="var">json</span>.<span class="fn">dump</span>(<span class="var">data</span>, <span class="var">f</span>)
+
+<span class="comment"># Read from file</span>
+<span class="kw">with</span> <span class="kw">open</span>(<span class="str">"data.json"</span>, <span class="str">"r"</span>) <span class="kw">as</span> <span class="var">f</span>:
+    <span class="var">loaded</span> = <span class="var">json</span>.<span class="fn">load</span>(<span class="var">f</span>)</code></pre>
+            </div>
+
+            <div class="explain-box">
+              <span class="explain-tag">dumps vs dump / loads vs load</span>
+              <p>The <code>s</code> means <em>string</em>. <code>dumps/loads</code> work with strings.
+                <code>dump/load</code> work with files. Once you get that, it clicks forever.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 15 -->
+      <div class="day-block" data-day="15" data-tags="virtual environment pip venv packages install requirements">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-15">
+          <div class="day-left">
+            <span class="day-number">15</span>
+            <div class="day-info">
+              <span class="day-title">Virtual Environments & pip</span>
+              <span class="day-meta">venv · pip install · requirements.txt · isolation</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 15 complete" aria-pressed="false" data-day="15">○</button>
+        </div>
+        <div class="day-panel" id="lesson-15" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">🏠</div>
+              <div>
+                <h4>Every Project Has Its Own Home</h4>
+                <p>Different projects need different package versions. Virtual environments keep each project in its own
+                  bubble - no conflicts, no chaos.</p>
+              </div>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">bash</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="comment"># Create venv</span>
+python -m venv venv
+
+<span class="comment"># Activate (Windows)</span>
+venv\Scripts\activate
+
+<span class="comment"># Activate (Mac/Linux)</span>
+source venv/bin/activate
+
+<span class="comment"># Install a package</span>
+pip install requests flask
+
+<span class="comment"># Save all dependencies</span>
+pip freeze > requirements.txt
+
+<span class="comment"># Install from requirements (for teammates)</span>
+pip install -r requirements.txt
+
+<span class="comment"># Deactivate when done</span>
+deactivate</code></pre>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>Mental model:</strong> A virtual environment is a sealed container. Packages installed inside
+                stay inside - they don't bleed into other projects or your system Python.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 16 -->
+      <div class="day-block" data-day="16" data-tags="api http requests get post json response status code">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-16">
+          <div class="day-left">
+            <span class="day-number">16</span>
+            <div class="day-info">
+              <span class="day-title">APIs & HTTP Requests</span>
+              <span class="day-meta">requests · GET · POST · status codes · JSON responses</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 16 complete" aria-pressed="false" data-day="16">○</button>
+        </div>
+        <div class="day-panel" id="lesson-16" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">🌐</div>
+              <div>
+                <h4>Your Code Talks to the Internet</h4>
+                <p>APIs let your Python program fetch data from anywhere on the web - weather, GitHub, maps, news,
+                  whatever. This is where Python gets truly powerful.</p>
+              </div>
+            </div>
+
+            <div class="analogy-box">
+              <span class="analogy-tag">Real Life Analogy</span>
+              <p>You = client · API = waiter · Server = kitchen<br>You place an order (request) → Kitchen makes it →
+                Waiter brings back data (response)</p>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">import</span> <span class="var">requests</span>
+
+<span class="comment"># GET request - fetch data</span>
+<span class="var">response</span> = <span class="var">requests</span>.<span class="fn">get</span>(<span class="str">"https://api.github.com"</span>)
+
+<span class="kw">print</span>(<span class="var">response</span>.<span class="fn">status_code</span>)  <span class="comment"># 200 = success</span>
+
+<span class="var">data</span> = <span class="var">response</span>.<span class="fn">json</span>()         <span class="comment"># parse JSON response</span>
+<span class="kw">print</span>(<span class="var">data</span>[<span class="str">"current_user_url"</span>])
+
+<span class="comment"># POST request - send data</span>
+<span class="var">payload</span> = {<span class="str">"name"</span>: <span class="str">"Alex"</span>}
+<span class="var">r</span> = <span class="var">requests</span>.<span class="fn">post</span>(<span class="str">"https://httpbin.org/post"</span>, <span class="fn">json</span>=<span class="var">payload</span>)
+<span class="kw">print</span>(<span class="var">r</span>.<span class="fn">json</span>())</code></pre>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>Status codes:</strong> 200 = OK · 404 = Not Found · 500 = Server Error · Always check before
+                using the response data.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 17 -->
+      <div class="day-block" data-day="17" data-tags="oop classes objects init self methods attributes">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-17">
+          <div class="day-left">
+            <span class="day-number">17</span>
+            <div class="day-info">
+              <span class="day-title">OOP - Classes & Objects</span>
+              <span class="day-meta">class · __init__ · self · methods · attributes</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 17 complete" aria-pressed="false" data-day="17">○</button>
+        </div>
+        <div class="day-panel" id="lesson-17" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">🏗️</div>
+              <div>
+                <h4>Model the Real World in Code</h4>
+                <p>OOP lets you organize code around <em>things</em> (objects) rather than just functions. It's the
+                  foundation of almost every large-scale program ever written.</p>
+              </div>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">class</span> <span class="var">Student</span>:
+    <span class="kw">def</span> <span class="fn">__init__</span>(<span class="kw">self</span>, <span class="var">name</span>, <span class="var">age</span>):
+        <span class="kw">self</span>.<span class="var">name</span> = <span class="var">name</span>   <span class="comment"># attribute</span>
+        <span class="kw">self</span>.<span class="var">age</span> = <span class="var">age</span>
+
+    <span class="kw">def</span> <span class="fn">greet</span>(<span class="kw">self</span>):       <span class="comment"># method</span>
+        <span class="kw">print</span>(<span class="str">f"Hi, I'm {<span class="kw">self</span>.<span class="var">name</span>}"</span>)
+
+<span class="comment"># Create objects from the blueprint</span>
+<span class="var">s1</span> = <span class="var">Student</span>(<span class="str">"Alex"</span>, <span class="num">18</span>)
+<span class="var">s2</span> = <span class="var">Student</span>(<span class="str">"Sam"</span>, <span class="num">20</span>)
+
+<span class="var">s1</span>.<span class="fn">greet</span>()   <span class="comment"># Hi, I'm Alex</span>
+<span class="kw">print</span>(<span class="var">s2</span>.<span class="var">age</span>)  <span class="comment"># 20</span></code></pre>
+            </div>
+
+            <div class="explain-box">
+              <span class="explain-tag">What is self?</span>
+              <p><code>self</code> refers to the specific object being created or used. It's how Python tracks which
+                object's data you're talking about. Every method needs it as the first parameter.</p>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>class = blueprint</strong> · <strong>object = the actual thing built from that
+                  blueprint</strong> · <code>__init__</code> runs automatically when you create an object.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 18 -->
+      <div class="day-block" data-day="18" data-tags="inheritance polymorphism parent child override extends">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-18">
+          <div class="day-left">
+            <span class="day-number">18</span>
+            <div class="day-info">
+              <span class="day-title">Inheritance & Polymorphism</span>
+              <span class="day-meta">parent · child · override · same name, different behavior</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 18 complete" aria-pressed="false" data-day="18">○</button>
+        </div>
+        <div class="day-panel" id="lesson-18" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">🧬</div>
+              <div>
+                <h4>Classes Can Have Children</h4>
+                <p>Inheritance lets a class get all the features of another class for free, then extend or modify them.
+                  Less code, more power.</p>
+              </div>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">class</span> <span class="var">Vehicle</span>:        <span class="comment"># Parent class</span>
+    <span class="kw">def</span> <span class="fn">__init__</span>(<span class="kw">self</span>, <span class="var">brand</span>):
+        <span class="kw">self</span>.<span class="var">brand</span> = <span class="var">brand</span>
+    <span class="kw">def</span> <span class="fn">start</span>(<span class="kw">self</span>):
+        <span class="kw">print</span>(<span class="str">"Vehicle started"</span>)
+
+<span class="kw">class</span> <span class="var">Car</span>(<span class="var">Vehicle</span>):   <span class="comment"># inherits from Vehicle</span>
+    <span class="kw">def</span> <span class="fn">start</span>(<span class="kw">self</span>):     <span class="comment"># override parent method</span>
+        <span class="kw">print</span>(<span class="str">f"{<span class="kw">self</span>.<span class="var">brand</span>} car started with key"</span>)
+
+<span class="kw">class</span> <span class="var">Bike</span>(<span class="var">Vehicle</span>):
+    <span class="kw">def</span> <span class="fn">start</span>(<span class="kw">self</span>):
+        <span class="kw">print</span>(<span class="str">f"{<span class="kw">self</span>.<span class="var">brand</span>} bike started with kick"</span>)
+
+<span class="comment"># Polymorphism - same method, different behavior</span>
+<span class="kw">for</span> <span class="var">v</span> <span class="kw">in</span> [<span class="var">Car</span>(<span class="str">"Honda"</span>), <span class="var">Bike</span>(<span class="str">"Yamaha"</span>)]:
+    <span class="var">v</span>.<span class="fn">start</span>()  <span class="comment"># each responds differently!</span></code></pre>
+            </div>
+
+            <div class="mental-model">
+              <span class="mm-icon">🧠</span>
+              <p><strong>Inheritance</strong> = sharing features from a parent · <strong>Polymorphism</strong> = same
+                action name, but each class does it its own way. Together they make code insanely flexible.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 19 -->
+      <div class="day-block" data-day="19" data-tags="database sqlite sql insert select update delete">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-19">
+          <div class="day-left">
+            <span class="day-number">19</span>
+            <div class="day-info">
+              <span class="day-title">Databases - SQLite</span>
+              <span class="day-meta">sqlite3 · CREATE · INSERT · SELECT · UPDATE · DELETE</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 19 complete" aria-pressed="false" data-day="19">○</button>
+        </div>
+        <div class="day-panel" id="lesson-19" inert>
+          <div class="panel-content">
+            <div class="concept-card">
+              <div class="concept-icon">🗄️</div>
+              <div>
+                <h4>Files Are Fine. Databases Are Better.</h4>
+                <p>Files get messy fast. Databases organize data into tables with relationships - faster search, easier
+                  updates, structured queries.</p>
+              </div>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">import</span> <span class="var">sqlite3</span>
+
+<span class="var">conn</span> = <span class="var">sqlite3</span>.<span class="fn">connect</span>(<span class="str">"students.db"</span>)
+<span class="var">cursor</span> = <span class="var">conn</span>.<span class="fn">cursor</span>()
+
+<span class="comment"># Create table</span>
+<span class="var">cursor</span>.<span class="fn">execute</span>(<span class="str">"""
+    CREATE TABLE IF NOT EXISTS students (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        name TEXT,
+        age INTEGER
+    )
+"""</span>)
+
+<span class="comment"># Insert</span>
+<span class="var">cursor</span>.<span class="fn">execute</span>(<span class="str">"INSERT INTO students (name, age) VALUES (?, ?)"</span>, (<span class="str">"Alex"</span>, <span class="num">18</span>))
+<span class="var">conn</span>.<span class="fn">commit</span>()
+
+<span class="comment"># Read all</span>
+<span class="var">cursor</span>.<span class="fn">execute</span>(<span class="str">"SELECT * FROM students"</span>)
+<span class="kw">for</span> <span class="var">row</span> <span class="kw">in</span> <span class="var">cursor</span>.<span class="fn">fetchall</span>():
+    <span class="kw">print</span>(<span class="var">row</span>)
+
+<span class="var">conn</span>.<span class="fn">close</span>()</code></pre>
+            </div>
+
+            <div class="warn-box">
+              <span class="warn-icon">🔒</span>
+              <p>Always use <code>?</code> placeholders for user input - never put variables directly in SQL strings.
+                That's how SQL injection attacks happen.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 20 -->
+      <div class="day-block" data-day="20" data-tags="project student management system final complete">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-20">
+          <div class="day-left">
+            <span class="day-number" style="color: var(--accent-gold)">20</span>
+            <div class="day-info">
+              <span class="day-title">Mini Project: Putting It All Together</span>
+              <span class="day-meta">Student Management System · real · full · working</span>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 20 complete" aria-pressed="false" data-day="20">○</button>
+        </div>
+        <div class="day-panel" id="lesson-20" inert>
+          <div class="panel-content">
+            <div class="concept-card"
+              style="background: linear-gradient(135deg, rgba(255,215,0,0.08), rgba(255,107,53,0.08));">
+              <div class="concept-icon">🎉</div>
+              <div>
+                <h4>You Made It.</h4>
+                <p>Day 20. Everything you've learned converges into one project. Not perfect code - but <em>real</em>
+                  code. And that's what matters.</p>
+              </div>
+            </div>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">import</span> <span class="var">sqlite3</span>
+
+<span class="var">conn</span> = <span class="var">sqlite3</span>.<span class="fn">connect</span>(<span class="str">"students.db"</span>)
+<span class="var">cursor</span> = <span class="var">conn</span>.<span class="fn">cursor</span>()
+
+<span class="var">cursor</span>.<span class="fn">execute</span>(<span class="str">"""CREATE TABLE IF NOT EXISTS students
+    (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, age INTEGER)"""</span>)
+<span class="var">conn</span>.<span class="fn">commit</span>()
+
+<span class="kw">def</span> <span class="fn">add_student</span>(<span class="var">name</span>, <span class="var">age</span>):
+    <span class="var">cursor</span>.<span class="fn">execute</span>(<span class="str">"INSERT INTO students (name, age) VALUES (?, ?)"</span>, (<span class="var">name</span>, <span class="var">age</span>))
+    <span class="var">conn</span>.<span class="fn">commit</span>()
+    <span class="kw">print</span>(<span class="str">f"✓ Added {<span class="var">name</span>}"</span>)
+
+<span class="kw">def</span> <span class="fn">view_students</span>():
+    <span class="var">cursor</span>.<span class="fn">execute</span>(<span class="str">"SELECT * FROM students"</span>)
+    <span class="kw">for</span> <span class="var">s</span> <span class="kw">in</span> <span class="var">cursor</span>.<span class="fn">fetchall</span>(): <span class="kw">print</span>(<span class="var">s</span>)
+
+<span class="kw">while</span> <span class="kw">True</span>:
+    <span class="kw">print</span>(<span class="str">"\n1. Add  2. View  3. Exit"</span>)
+    <span class="var">choice</span> = <span class="kw">input</span>(<span class="str">"→ "</span>)
+    <span class="kw">if</span> <span class="var">choice</span> == <span class="str">"1"</span>:
+        <span class="kw">try</span>:
+            <span class="fn">add_student</span>(<span class="kw">input</span>(<span class="str">"Name: "</span>), <span class="kw">int</span>(<span class="kw">input</span>(<span class="str">"Age: "</span>)))
+        <span class="kw">except</span> <span class="var">ValueError</span>:
+            <span class="kw">print</span>(<span class="str">"Invalid age"</span>)
+    <span class="kw">elif</span> <span class="var">choice</span> == <span class="str">"2"</span>: <span class="fn">view_students</span>()
+    <span class="kw">elif</span> <span class="var">choice</span> == <span class="str">"3"</span>:
+        <span class="var">conn</span>.<span class="fn">close</span>()
+        <span class="kw">break</span></code></pre>
+            </div>
+
+            <div class="final-note">
+              <h4>Concepts used in this one project</h4>
+              <div class="used-tags">
+                <span>Variables</span><span>Functions</span><span>Loops</span>
+                <span>Conditions</span><span>Error Handling</span><span>SQLite</span>
+                <span>Input/Output</span><span>Modular thinking</span>
+              </div>
+              <p style="margin-top:16px">The goal was never to write perfect code on Day 20. It was to get here. Build,
+                break, fix, repeat. That's the whole game.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==============================
+           DAY 21: Virtual Environments Deep Dive
+           ============================== -->
+      <div class="day-block" data-day="21" data-tags="venv virtual environments pip packages dependencies">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-21">
+          <div class="day-left">
+            <span class="day-number">21</span>
+            <div class="day-info">
+              <h3 class="day-title">Virtual Environments</h3>
+              <p class="day-desc">Isolating project dependencies like a pro</p>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 21 complete" aria-pressed="false" data-day="21">○</button>
+        </div>
+        <div class="day-panel" id="lesson-21" inert>
+          <div class="panel-content">
+            <p>Ever had a project break because another project updated a library? Virtual environments fix this by creating an isolated sandbox for each project. It's an absolute must-have for professional development.</p>
+            
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">bash</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code># Create a virtual environment
+python -m venv myenv
+
+# Activate it (Mac/Linux)
+source myenv/bin/activate
+
+# Activate it (Windows)
+myenv\Scripts\activate
+
+# Now install isolated packages
+pip install requests
+
+# Save dependencies to a file
+pip freeze > requirements.txt</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==============================
+           DAY 22: Web Scraping
+           ============================== -->
+      <div class="day-block" data-day="22" data-tags="scraping beautifulsoup html parse data">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-22">
+          <div class="day-left">
+            <span class="day-number">22</span>
+            <div class="day-info">
+              <h3 class="day-title">Web Scraping</h3>
+              <p class="day-desc">Extracting data from websites using BeautifulSoup</p>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 22 complete" aria-pressed="false" data-day="22">○</button>
+        </div>
+        <div class="day-panel" id="lesson-22" inert>
+          <div class="panel-content">
+            <p>If a website doesn't have an API, you can scrape it! Web scraping involves downloading the HTML of a page and parsing it to extract the information you need using libraries like <code>BeautifulSoup</code>.</p>
+            
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">import</span> <span class="var">requests</span>
+<span class="kw">from</span> <span class="var">bs4</span> <span class="kw">import</span> <span class="var">BeautifulSoup</span>
+
+<span class="var">url</span> = <span class="str">"https://example.com"</span>
+<span class="var">response</span> = <span class="var">requests</span>.<span class="fn">get</span>(<span class="var">url</span>)
+<span class="var">soup</span> = <span class="var">BeautifulSoup</span>(<span class="var">response</span>.<span class="var">text</span>, <span class="str">'html.parser'</span>)
+
+<span class="cmt"># Find the first h1 tag</span>
+<span class="var">main_heading</span> = <span class="var">soup</span>.<span class="fn">find</span>(<span class="str">'h1'</span>).<span class="var">text</span>
+<span class="kw">print</span>(<span class="str">f"Heading: {<span class="var">main_heading</span>}"</span>)
+
+<span class="cmt"># Find all links</span>
+<span class="var">links</span> = <span class="var">soup</span>.<span class="fn">find_all</span>(<span class="str">'a'</span>)
+<span class="kw">for</span> <span class="var">link</span> <span class="kw">in</span> <span class="var">links</span>:
+    <span class="kw">print</span>(<span class="var">link</span>.<span class="fn">get</span>(<span class="str">'href'</span>))</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==============================
+           DAY 23: Building a Flask API
+           ============================== -->
+      <div class="day-block" data-day="23" data-tags="flask api web backend server routes">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-23">
+          <div class="day-left">
+            <span class="day-number">23</span>
+            <div class="day-info">
+              <h3 class="day-title">Building a Flask API</h3>
+              <p class="day-desc">Create your own web server and endpoints</p>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 23 complete" aria-pressed="false" data-day="23">○</button>
+        </div>
+        <div class="day-panel" id="lesson-23" inert>
+          <div class="panel-content">
+            <p>Instead of just consuming APIs, let's build one! Flask is a lightweight web framework that lets you spin up a server and define routes in just a few lines of code.</p>
+            
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">from</span> <span class="var">flask</span> <span class="kw">import</span> <span class="var">Flask</span>, <span class="var">jsonify</span>
+
+<span class="var">app</span> = <span class="var">Flask</span>(<span class="var">__name__</span>)
+
+<span class="kw">@app</span>.<span class="fn">route</span>(<span class="str">'/'</span>)
+<span class="kw">def</span> <span class="fn">home</span>():
+    <span class="kw">return</span> <span class="fn">jsonify</span>({<span class="str">"message"</span>: <span class="str">"Welcome to my API!"</span>})
+
+<span class="kw">@app</span>.<span class="fn">route</span>(<span class="str">'/api/data'</span>)
+<span class="kw">def</span> <span class="fn">get_data</span>():
+    <span class="kw">return</span> <span class="fn">jsonify</span>({<span class="str">"status"</span>: <span class="str">"success"</span>, <span class="str">"items"</span>: [<span class="str">1</span>, <span class="str">2</span>, <span class="str">3</span>]})
+
+<span class="kw">if</span> <span class="var">__name__</span> == <span class="str">'__main__'</span>:
+    <span class="var">app</span>.<span class="fn">run</span>(<span class="var">debug</span>=<span class="kw">True</span>)</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==============================
+           DAY 24: Decorators
+           ============================== -->
+      <div class="day-block" data-day="24" data-tags="decorators functions wrapper advanced meta">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-24">
+          <div class="day-left">
+            <span class="day-number">24</span>
+            <div class="day-info">
+              <h3 class="day-title">Decorators</h3>
+              <p class="day-desc">Wrapping functions to add behavior dynamically</p>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 24 complete" aria-pressed="false" data-day="24">○</button>
+        </div>
+        <div class="day-panel" id="lesson-24" inert>
+          <div class="panel-content">
+            <p>A decorator takes in a function, adds some functionality, and returns it. You saw this with Flask's <code>@app.route()</code>. They are perfect for logging, timing, and access control.</p>
+            
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">import</span> <span class="var">time</span>
+
+<span class="kw">def</span> <span class="fn">timer_decorator</span>(<span class="var">func</span>):
+    <span class="kw">def</span> <span class="fn">wrapper</span>(<span class="var">*args</span>, <span class="var">**kwargs</span>):
+        <span class="var">start</span> = <span class="var">time</span>.<span class="fn">time</span>()
+        <span class="var">result</span> = <span class="fn">func</span>(<span class="var">*args</span>, <span class="var">**kwargs</span>)
+        <span class="var">end</span> = <span class="var">time</span>.<span class="fn">time</span>()
+        <span class="kw">print</span>(<span class="str">f"Function took {<span class="var">end</span> - <span class="var">start</span>:.4f} seconds"</span>)
+        <span class="kw">return</span> <span class="var">result</span>
+    <span class="kw">return</span> <span class="var">wrapper</span>
+
+<span class="kw">@timer_decorator</span>
+<span class="kw">def</span> <span class="fn">slow_function</span>():
+    <span class="var">time</span>.<span class="fn">sleep</span>(<span class="str">1</span>)
+    <span class="kw">print</span>(<span class="str">"Done!"</span>)
+
+<span class="fn">slow_function</span>()</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==============================
+           DAY 25: Generators & Yield
+           ============================== -->
+      <div class="day-block" data-day="25" data-tags="generators yield memory efficiency iterator">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-25">
+          <div class="day-left">
+            <span class="day-number">25</span>
+            <div class="day-info">
+              <h3 class="day-title">Generators & Yield</h3>
+              <p class="day-desc">Processing massive datasets without crashing</p>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 25 complete" aria-pressed="false" data-day="25">○</button>
+        </div>
+        <div class="day-panel" id="lesson-25" inert>
+          <div class="panel-content">
+            <p>If you need to process a million items, creating a list of them will crash your RAM. Generators use the <code>yield</code> keyword to produce one item at a time, keeping your memory usage near zero.</p>
+            
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">def</span> <span class="fn">infinite_numbers</span>():
+    <span class="var">n</span> = <span class="str">0</span>
+    <span class="kw">while</span> <span class="kw">True</span>:
+        <span class="kw">yield</span> <span class="var">n</span>
+        <span class="var">n</span> += <span class="str">1</span>
+
+<span class="var">gen</span> = <span class="fn">infinite_numbers</span>()
+<span class="kw">print</span>(<span class="fn">next</span>(<span class="var">gen</span>)) <span class="cmt"># 0</span>
+<span class="kw">print</span>(<span class="fn">next</span>(<span class="var">gen</span>)) <span class="cmt"># 1</span>
+<span class="kw">print</span>(<span class="fn">next</span>(<span class="var">gen</span>)) <span class="cmt"># 2</span>
+
+<span class="cmt"># Memory efficient way to read a huge file:</span>
+<span class="kw">def</span> <span class="fn">read_large_file</span>(<span class="var">file_obj</span>):
+    <span class="kw">for</span> <span class="var">line</span> <span class="kw">in</span> <span class="var">file_obj</span>:
+        <span class="kw">yield</span> <span class="var">line</span></code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==============================
+           DAY 26: List Comprehensions & Lambdas
+           ============================== -->
+      <div class="day-block" data-day="26" data-tags="comprehension lambda concise mapping filtering">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-26">
+          <div class="day-left">
+            <span class="day-number">26</span>
+            <div class="day-info">
+              <h3 class="day-title">List Comprehensions & Lambdas</h3>
+              <p class="day-desc">Writing concise, Pythonic one-liners</p>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 26 complete" aria-pressed="false" data-day="26">○</button>
+        </div>
+        <div class="day-panel" id="lesson-26" inert>
+          <div class="panel-content">
+            <p>List comprehensions let you create a new list by applying an expression to each item in an iterable. Lambdas are small, anonymous functions. Together, they make your code incredibly concise and 'Pythonic'.</p>
+            
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="cmt"># The old way:</span>
+<span class="var">squares</span> = []
+<span class="kw">for</span> <span class="var">i</span> <span class="kw">in</span> <span class="fn">range</span>(<span class="str">10</span>):
+    <span class="kw">if</span> <span class="var">i</span> % <span class="str">2</span> == <span class="str">0</span>:
+        <span class="var">squares</span>.<span class="fn">append</span>(<span class="var">i</span>**<span class="str">2</span>)
+
+<span class="cmt"># The Pythonic way (List Comprehension):</span>
+<span class="var">squares</span> = [<span class="var">i</span>**<span class="str">2</span> <span class="kw">for</span> <span class="var">i</span> <span class="kw">in</span> <span class="fn">range</span>(<span class="str">10</span>) <span class="kw">if</span> <span class="var">i</span> % <span class="str">2</span> == <span class="str">0</span>]
+
+<span class="cmt"># Lambda functions (anonymous one-liners):</span>
+<span class="var">add</span> = <span class="kw">lambda</span> <span class="var">x</span>, <span class="var">y</span>: <span class="var">x</span> + <span class="var">y</span>
+<span class="kw">print</span>(<span class="fn">add</span>(<span class="str">5</span>, <span class="str">3</span>)) <span class="cmt"># 8</span>
+
+<span class="cmt"># Using lambda with map():</span>
+<span class="var">nums</span> = [<span class="str">1</span>, <span class="str">2</span>, <span class="str">3</span>]
+<span class="var">doubled</span> = <span class="fn">list</span>(<span class="fn">map</span>(<span class="kw">lambda</span> <span class="var">x</span>: <span class="var">x</span> * <span class="str">2</span>, <span class="var">nums</span>))</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==============================
+           DAY 27: Regex (Regular Expressions)
+           ============================== -->
+      <div class="day-block" data-day="27" data-tags="regex regular expressions pattern matching text parse">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-27">
+          <div class="day-left">
+            <span class="day-number">27</span>
+            <div class="day-info">
+              <h3 class="day-title">Regular Expressions</h3>
+              <p class="day-desc">Superpowered text searching and validation</p>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 27 complete" aria-pressed="false" data-day="27">○</button>
+        </div>
+        <div class="day-panel" id="lesson-27" inert>
+          <div class="panel-content">
+            <p>Regular expressions (Regex) look like keyboard mash, but they are incredibly powerful for validating inputs (like emails) or extracting specific patterns from a giant block of text.</p>
+            
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">import</span> <span class="var">re</span>
+
+<span class="var">text</span> = <span class="str">"Contact me at hello@world.com or spam@test.org"</span>
+
+<span class="cmt"># Extract all emails</span>
+<span class="var">pattern</span> = <span class="str">r"[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9-.]+"</span>
+<span class="var">emails</span> = <span class="var">re</span>.<span class="fn">findall</span>(<span class="var">pattern</span>, <span class="var">text</span>)
+
+<span class="kw">print</span>(<span class="var">emails</span>) 
+<span class="cmt"># ['hello@world.com', 'spam@test.org']</span>
+
+<span class="cmt"># Validating a phone number format</span>
+<span class="var">is_valid</span> = <span class="var">re</span>.<span class="fn">match</span>(<span class="str">r"^\d{3}-\d{3}-\d{4}$"</span>, <span class="str">"123-456-7890"</span>)
+<span class="kw">print</span>(<span class="fn">bool</span>(<span class="var">is_valid</span>)) <span class="cmt"># True</span></code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==============================
+           DAY 28: Git & GitHub
+           ============================== -->
+      <div class="day-block" data-day="28" data-tags="git github version control branches commits">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-28">
+          <div class="day-left">
+            <span class="day-number">28</span>
+            <div class="day-info">
+              <h3 class="day-title">Git & GitHub</h3>
+              <p class="day-desc">Version control to save your life (and code)</p>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 28 complete" aria-pressed="false" data-day="28">○</button>
+        </div>
+        <div class="day-panel" id="lesson-28" inert>
+          <div class="panel-content">
+            <p>If you aren't using Git, you aren't writing code safely. Git tracks changes to your files, letting you revert mistakes. GitHub is the cloud platform where you share your code and collaborate.</p>
+            
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">bash</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="cmt"># Initialize a repository</span>
+git init
+
+<span class="cmt"># Check status of modified files</span>
+git status
+
+<span class="cmt"># Stage changes</span>
+git add .
+
+<span class="cmt"># Save a snapshot with a message</span>
+git commit -m "Added regex functionality"
+
+<span class="cmt"># Push to GitHub</span>
+git push origin main</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==============================
+           DAY 29: Cloud Deployment Basics
+           ============================== -->
+      <div class="day-block" data-day="29" data-tags="deploy cloud render heroku server internet">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-29">
+          <div class="day-left">
+            <span class="day-number">29</span>
+            <div class="day-info">
+              <h3 class="day-title">Cloud Deployment</h3>
+              <p class="day-desc">Putting your Python app on the internet</p>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 29 complete" aria-pressed="false" data-day="29">○</button>
+        </div>
+        <div class="day-panel" id="lesson-29" inert>
+          <div class="panel-content">
+            <p>Code that only runs on your laptop is a hobby. Code on a server is a product. We use platforms like Render, Railway, or Heroku to host our Flask APIs or Python bots so the world can use them.</p>
+            <p>A crucial file for deployment is the <code>Procfile</code>, which tells the server how to start your app.</p>
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">text</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code>web: gunicorn app:app</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==============================
+           DAY 30: Final Capstone
+           ============================== -->
+      <div class="day-block" data-day="30" data-tags="capstone project finale portfolio backend">
+        <div class="lesson-header">
+        <button class="day-toggle" aria-expanded="false" aria-controls="lesson-30">
+          <div class="day-left">
+            <span class="day-number">30</span>
+            <div class="day-info">
+              <h3 class="day-title">Final Capstone</h3>
+              <p class="day-desc">Bringing it all together</p>
+            </div>
+          </div>
+          <div class="day-right">
+            
+            <span class="day-arrow">↓</span>
+          </div>
+        </button>
+        <button class="day-check" type="button" aria-label="Mark day 30 complete" aria-pressed="false" data-day="30">○</button>
+        </div>
+        <div class="day-panel" id="lesson-30" inert>
+          <div class="panel-content">
+            <p>You made it. You understand variables, loops, classes, file handling, APIs, and web scraping. Today, you build a capstone project that uses everything.</p>
+            <p><strong>Idea:</strong> Build a Flask application that scrapes weather data or calls an API, stores it in an SQLite database, and displays it dynamically using HTML templates. Put it on GitHub and deploy it to Render.</p>
+            <p>Congratulations, you are a builder.</p>
+            
+            <div class="code-block">
+              <div class="code-header">
+                <span class="lang-tag">python</span>
+                <button class="copy-btn">Copy</button>
+              </div>
+              <pre><code><span class="kw">class</span> <span class="fn">Developer</span>:
+    <span class="kw">def</span> <span class="fn">__init__</span>(<span class="var">self</span>, <span class="var">name</span>):
+        <span class="var">self</span>.<span class="var">name</span> = <span class="var">name</span>
+        <span class="var">self</span>.<span class="var">skills</span> = [<span class="str">"Python"</span>, <span class="str">"Flask"</span>, <span class="str">"Git"</span>, <span class="str">"APIs"</span>]
+        <span class="var">self</span>.<span class="var">status</span> = <span class="str">"Builder"</span>
+
+    <span class="kw">def</span> <span class="fn">celebrate</span>(<span class="var">self</span>):
+        <span class="kw">print</span>(<span class="str">f"{<span class="var">self</span>.<span class="var">name</span>} has completed the 30-day journey!"</span>)
+
+<span class="var">me</span> = <span class="fn">Developer</span>(<span class="str">"Abhinay"</span>)
+<span class="var">me</span>.<span class="fn">celebrate</span>()</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end days-container -->
+  </main>
+
+  <!-- Connect Section -->
+  <section class="connect-section" id="connect">
+    <div class="connect-inner">
+      <div class="connect-tag">// let's connect</div>
+      <h2>Built in public. Learned in public.</h2>
+      <p>If this helped even one person - that's already a win. Hit me up if you want to chat, collaborate, or just say
+        hi.</p>
+      <div class="connect-links">
+        <a href="mailto:maiabhinayhoon@gmail.com" class="connect-btn email-btn">
+          <span>📧</span> maiabhinayhoon@gmail.com
+        </a>
+        <a href="https://www.linkedin.com/in/abhinayhai" target="_blank" class="connect-btn linkedin-btn">
+          <span>🔗</span> LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">{</span>
+        <span class="logo-text">py</span>
+        <span class="logo-bracket">}</span>
+      </div>
+      <div class="footer-info">
+        <p class="footer-name">Abhinay Pratap Singh</p>
+        <p class="footer-detail">CSE undergrad · Graphic Era Hill University</p>
+      </div>
+      <p class="footer-copy">© 2025 · Built while learning. Still learning.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" title="Back to top">↑</button>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

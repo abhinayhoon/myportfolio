@@ -1,0 +1,347 @@
+/* Both layouts use the same artwork and the same document order. */
+html { scroll-padding-top: calc(var(--atlas-rail) + env(safe-area-inset-top)); }
+a, button, input, select, summary { touch-action: manipulation; }
+:focus-visible { outline: 3px solid #e1a959; outline-offset: 4px; }
+:where(section,div,footer)[tabindex="-1"]:focus { outline: none; }
+:root:has(dialog[open]) { overflow: hidden; }
+.atlas-dialog[open] {
+  align-content: safe center;
+  padding: max(56px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom));
+}
+.atlas-dialog::backdrop { backdrop-filter: none; background: #031220e8; }
+.chapter-close { top: max(6px, env(safe-area-inset-top)); }
+.chapter-search { min-height: 44px; }
+@media (max-height: 640px) and (min-width: 520px) {
+  .atlas-dialog nav { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 18px; }
+  .atlas-dialog nav a { font-size: clamp(21px,4vw,32px); }
+}
+@media (max-aspect-ratio: 7/10) {
+  #hero .atlas-art-plate { background-image: url(/media/atlas/observatory-tall.webp); }
+}
+.atlas-nav > *, .atlas-grid, .orbital-map, .atlas-lead > *, .atlas-caption > * {
+  animation: none;
+}
+.atlas-nav .atlas-contact { transform: translateY(-50%); }
+html .atlas-nav .atlas-mark, html .atlas-nav .atlas-menu { animation: none; }
+html.pear-stage .atlas-art-plate, html:not(.pear-stage) .atlas-art-plate {
+  animation: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes arrive { from { transform: translateY(7px); opacity: .68; } }
+  .atlas-lead > .ink-button, .atlas-caption p, .atlas-caption small {
+    animation: arrive .5s var(--ease-press);
+  }
+  @keyframes lens { from { transform: scale(1.035); } }
+  html.pear-stage .atlas-art-plate { animation: lens 1.35s var(--ease-press); }
+  @media (hover: hover) and (pointer: fine) {
+    [data-magnetic]:hover { transform: translateY(-2px); }
+  }
+}
+html.pear-stage .scene-hidden {
+  content-visibility: hidden;
+}
+html.pear-stage .collection .case-visual img { height: auto; }
+html.pear-stage .the-work-feed .the-work-beat:not(.is-active) { pointer-events: none; }
+html.pear-stage #achievements .ach-grid { overscroll-behavior: auto; }
+html.pear-stage #experience .edu-stops button { min-height: 32px; }
+.ach-cert-thumb img, .ach-oracle-badge-wrap img { object-fit: contain; }
+.ach-right, .ach-left, .ach-oracle-copy, .ach-toolbar, .ach-ms-meta { min-width: 0; }
+.ach-item-body h4 { display: block; overflow: visible; }
+.ach-tabs button { min-height: 36px; }
+.detail.wrap { padding-inline: env(safe-area-inset-left) env(safe-area-inset-right); }
+.detail h1 { font-size: clamp(36px, 8.8vw, 116px); line-height: 1; overflow-wrap: anywhere; }
+.detail .ln { overflow: visible; }
+.detail .detail-intro { line-height: 1.45; }
+.detail .prose { max-width: 70ch; overflow-wrap: anywhere; }
+.detail .prose p, .detail .prose li { font-size: clamp(16px,1.35vw,19px); line-height: 1.65; }
+.detail .detail-links { flex-wrap: wrap; gap: 12px 20px; }
+.detail .detail-links > *, .detail .crumb { min-height: 44px; display: inline-flex; align-items: center; }
+.detail .detail-figure img { object-fit: contain; height: auto; width: 100%; }
+.detail-cinema::before { animation: none; }
+@media (max-width: 760px) {
+  .detail-body, .detail-body > * { min-width: 0; }
+  .detail .detail-head { padding-block: 22px; }
+  .detail .detail-links > button { font-size: 14px; }
+  .detail .detail-figure { margin-block: 32px; }
+  .palette-query input, .filters input, .filters select { font-size: 16px; }
+}
+html:not(.pear-stage) {
+  --gutter: max(clamp(20px,6vw,100px), env(safe-area-inset-left), env(safe-area-inset-right));
+  --chapter-space: clamp(56px,9vw,128px);
+}
+html:not(.pear-stage) .atlas-nav {
+  height: calc(var(--atlas-rail) + env(safe-area-inset-top));
+  padding-top: env(safe-area-inset-top);
+}
+html:not(.pear-stage) .atlas-nav.is-scrolled { background: #071929f5; }
+html:not(.pear-stage) .atlas-nav .atlas-mark { left: env(safe-area-inset-left); height: var(--atlas-rail); }
+html:not(.pear-stage) .atlas-menu {
+  top: env(safe-area-inset-top);
+  right: max(6px,env(safe-area-inset-right));
+  left: auto;
+  height: var(--atlas-rail);
+  width: 44px;
+}
+html:not(.pear-stage) .atlas-contact {
+  top: calc(50% + env(safe-area-inset-top) / 2);
+  right: calc(56px + env(safe-area-inset-right));
+  min-height: 40px;
+}
+html:not(.pear-stage) .pear-hud {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: absolute;
+  left: calc(var(--atlas-rail) + 8px + env(safe-area-inset-left));
+  height: var(--atlas-rail);
+  font: 500 10px var(--mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+html:not(.pear-stage) .pear-hud-rail { display: none; }
+@media (max-width: 530px) { .pear-hud-label { display: none; } }
+html:not(.pear-stage) #hero :is(.atlas-art,.atlas-first,.atlas-second,.atlas-garden,.garden-copy,.atlas-caption,.atlas-lead),
+html:not(.pear-stage) :is(.notes-sky,.contact-backdrop) {
+  animation: none;
+  transform: none;
+  filter: none;
+  opacity: 1;
+}
+html:not(.pear-stage) .atlas-first, html:not(.pear-stage) .atlas-second {
+  overflow: clip;
+  min-height: 550px;
+}
+html:not(.pear-stage) .atlas-second { height: clamp(470px,78svh,920px); min-height: 0; }
+html:not(.pear-stage) .atlas-garden { animation: none; }
+html:not(.pear-stage) .garden-copy { right: var(--gutter); text-shadow: 0 2px 16px #04101d; }
+html:not(.pear-stage) .atlas-lead { text-shadow: 0 2px 16px #03121e; }
+html:not(.pear-stage) .atlas-lead > p { max-width: 34em; }
+html:not(.pear-stage) .atlas-lead .ink-button { min-height: 44px; }
+html:not(.pear-stage) .atlas-caption small { justify-self: start; }
+html:not(.pear-stage) .atlas-grid:before, html:not(.pear-stage) .atlas-grid i { top: 80%; }
+html:not(.pear-stage) .atlas-grid::after { display: none; }
+@media (max-width: 759px) {
+  html:not(.pear-stage) #hero .atlas-lead { bottom: 24%; left: var(--gutter); right: var(--gutter); }
+  html:not(.pear-stage) #hero .atlas-lead h1 { font-size: clamp(29px,9.4vw,52px); }
+  html:not(.pear-stage) #hero .atlas-lead > p { font-size: clamp(15px,4vw,18px); line-height: 1.36; max-width: 34ch; }
+  html:not(.pear-stage) #hero .atlas-caption { bottom: 4.5%; left: var(--gutter); }
+  html:not(.pear-stage) #hero .atlas-grid { left: var(--gutter); right: var(--gutter); }
+  html:not(.pear-stage) #hero .garden-copy { left: var(--gutter); bottom: 12%; }
+  html:not(.pear-stage) #hero .garden-copy p { font-size: 16px; }
+}
+@media (min-width: 760px) {
+  html:not(.pear-stage) .atlas-lead { width: 57%; top: 33%; }
+  html:not(.pear-stage) .atlas-lead .ink-button { margin-top: 24px; }
+  html:not(.pear-stage) .atlas-caption { top: 83%; }
+}
+@media (max-height: 560px) and (min-width: 480px) {
+  html:not(.pear-stage) #hero .atlas-first { min-height: 372px; }
+  html:not(.pear-stage) #hero .atlas-lead { top: 22%; bottom: auto; width: 62%; left: var(--gutter); }
+  html:not(.pear-stage) #hero .atlas-lead h1 { font-size: clamp(27px,5vw,42px); }
+  html:not(.pear-stage) #hero .atlas-lead > p { font-size: 15px; margin-top: 10px; }
+  html:not(.pear-stage) #hero .atlas-lead .ink-button { margin-top: 14px; }
+  html:not(.pear-stage) #hero .atlas-caption { top: auto; bottom: 3%; display: flex; gap: 12px; }
+  html:not(.pear-stage) #hero .atlas-caption p { font-size: 13px; }
+}
+html:not(.pear-stage) :is(.collection,#about,#experience,#achievements) {
+  --text: #fff7e8;
+  --muted: #d5dce2;
+  --line: #ebdfcd44;
+  --accent: #f0d3a4;
+  color: var(--text);
+  background: #071929;
+  margin: 0;
+  width: 100%;
+  max-width: none;
+  padding: 0;
+}
+html:not(.pear-stage) .collection .case-track { margin: 0; width: 100%; max-width: none; border: 0; }
+html:not(.pear-stage) :is(.case-pair,.archive-block,#about,#experience,#achievements) {
+  position: relative;
+  padding: var(--chapter-space) max(var(--gutter), (100vw - 1240px)/2);
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  border-bottom: 1px solid var(--line);
+  gap: clamp(28px,5vw,72px);
+  isolation: isolate;
+}
+html:not(.pear-stage) :is(.case-pair,.archive-block,#about,#experience,#achievements)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--plate) center / cover;
+  opacity: .16;
+  pointer-events: none;
+}
+#breach, #achievements { --plate: url(/media/atlas/observatory.webp); }
+#signalcheck { --plate: url(/media/atlas/workshop.webp); }
+#archive { --plate: url(/media/atlas/field.webp); }
+#about { --plate: url(/media/atlas/garden.webp); }
+#experience { --plate: url(/media/atlas/laurel.webp); }
+html:not(.pear-stage) .case-pair .case-visual { padding: 0; margin: 0; }
+html:not(.pear-stage) .case-visual img { height: auto; }
+html:not(.pear-stage) .case-writing { min-width: 0; }
+html:not(.pear-stage) .case-writing h3 { font-size: clamp(35px, 7vw, 60px); }
+html:not(.pear-stage) .case-writing p:not(.kicker), html:not(.pear-stage) .education-list p { font-size: 16px; line-height: 1.55; }
+html:not(.pear-stage) .case-tabs { gap: 8px; }
+html:not(.pear-stage) .case-tabs button, html:not(.pear-stage) :is(.case-links a, .photo-link, .lab-modes button, summary) { min-height: 44px; }
+html:not(.pear-stage) .case-tabs button { font-size: 13px; padding: 8px 12px; }
+html:not(.pear-stage) .case-tabs button[aria-pressed=true] { background: #dfc28f; color: #101820; border-color: #dfc28f; }
+html:not(.pear-stage) .case-links { flex-wrap: wrap; margin-top: 12px; gap: 6px 20px; }
+html:not(.pear-stage) .archive-top { align-items: start; flex-wrap: wrap; }
+html:not(.pear-stage) .filters { flex-wrap: wrap; max-width: 100%; }
+html:not(.pear-stage) .filters :is(label,input,select) { max-width: 100%; min-width: 0; }
+html:not(.pear-stage) .filters :is(input,select) { min-height: 44px; color: #fff7e8; background: #0a2034; }
+html:not(.pear-stage) .filters input::placeholder { color: #bccad7; }
+html:not(.pear-stage) .project-row { overflow-wrap: anywhere; }
+html:not(.pear-stage) .profile-copy p { font-size: 16px; }
+html:not(.pear-stage) .profile-copy a, html:not(.pear-stage) .personal-print button { min-height: 44px; }
+html:not(.pear-stage) .education-head { position: static; }
+html:not(.pear-stage) .education-list article { transform: none; }
+html:not(.pear-stage) .ach-grid { max-height: min(64svh,540px); overscroll-behavior: auto; }
+html:not(.pear-stage) :is(.ach-oracle-card,.ach-right) { backdrop-filter: none; -webkit-backdrop-filter: none; }
+html:not(.pear-stage) .notes-pin { min-height: 0; padding: var(--chapter-space) var(--gutter); }
+html:not(.pear-stage) .notes-pin h2 { font-size: clamp(35px,7.5vw,74px); margin-bottom: 32px; }
+html:not(.pear-stage) .portable-notes { background: #06182ac7; border-block: 1px solid #fff4; }
+html:not(.pear-stage) .portable-notes details { padding: 0; }
+html:not(.pear-stage) .portable-notes summary { padding-block: 18px; font: 400 clamp(22px,5vw,32px)/1.1 var(--serif); }
+html:not(.pear-stage) .portable-notes p { font: 400 16px/1.55 var(--sans); padding-top: 0; }
+html:not(.pear-stage) .optical::before, html:not(.pear-stage) .notes-sky, html:not(.pear-stage) .contact-backdrop { animation: none; }
+html:not(.pear-stage) .optical .print-original { display: none; }
+html:not(.pear-stage) .lab-modes { flex-wrap: wrap; }
+html:not(.pear-stage) #contact .contact-finale { display: block; background: #041425; }
+html:not(.pear-stage) #contact .contact-invite { min-height: 68svh; padding: 84px var(--gutter); justify-content: center; }
+html:not(.pear-stage) #contact .contact-end { padding-bottom: max(22px,env(safe-area-inset-bottom)); }
+@media (max-width: 800px) {
+  html:not(.pear-stage) :is(.case-pair,#experience,#about,.ach-shell) { grid-template-columns: minmax(0,1fr); }
+  html:not(.pear-stage) .case-writing { max-width: none; }
+  html:not(.pear-stage) .case-pair { align-items: start; }
+  html:not(.pear-stage) .ach-shell { gap: 22px; }
+  html:not(.pear-stage) .ach-tabs button { min-height: 44px; }
+  html:not(.pear-stage) .ach-grid { grid-template-columns: 1fr; }
+  html:not(.pear-stage) .ach-toolbar { flex-wrap: wrap; }
+  html:not(.pear-stage) .archive-block .project-row { grid-template-columns: 74px minmax(0,1fr) 18px; gap: 12px; }
+  html:not(.pear-stage) .row-meta { display: none; }
+  html:not(.pear-stage) .row-summary { font-size: 14px; }
+  html:not(.pear-stage) .project-row h4 { font-size: 23px; }
+  html:not(.pear-stage) .project-row .thumb { align-self: start; margin-top: 5px; }
+  html:not(.pear-stage) .archive-heading { font-size: clamp(33px,7vw,46px); }
+  html:not(.pear-stage) .optical { padding: var(--chapter-space) var(--gutter); }
+}
+@media (pointer: coarse) {
+  .project-row:hover h4 { transform: none; }
+  .project-row:hover img, .case-visual a:hover img, .ach-item:hover { transform: none; scale: none; }
+  button:active, a:active, summary:active { opacity: .76; }
+  .detail-cinema { position: absolute; height: 100svh; opacity: .48; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+/* Fetch each decorative plate just before its chapter becomes visible.
+   Without JS the static document always has all of its art. */
+html.defer-art :is(#breach,#signalcheck,#archive,#about,#experience,#achievements,#beyond,.contact-finale):not(.with-art)::before,
+html.defer-art :is(#breach,#signalcheck,#archive,#about,#experience,#achievements):not(.with-art)::after,
+html.defer-art #skills:not(.with-art) .notes-sky,
+html.defer-art #contact .contact-finale:not(.with-art) .contact-backdrop {
+  background-image: none !important;
+}
+html:not(.pear-stage) .atlas-nav .atlas-contact { transform: translateY(-50%); }
+html:not(.pear-stage) #hero .atlas-art-plate { filter: brightness(1.12) saturate(.97); }
+html:not(.pear-stage) #hero .atlas-art { contain: paint; }
+html:not(.pear-stage) .atlas-nav.is-scrolled .atlas-contact { background: #162e45; }
+html:not(.pear-stage) .ach-cred-id { overflow-wrap: anywhere; }
+html:not(.pear-stage) .case-tabs.ach-tabs { margin: 0; flex-wrap: wrap; }
+html:not(.pear-stage) .ach-pdf-link, html:not(.pear-stage) .ach-profile-link { min-height: 44px; }
+@media (max-width: 420px) {
+  .ach-oracle-top { grid-template-columns: 66px minmax(0,1fr); gap: 12px; }
+  .ach-oracle-actions { grid-template-columns: 1fr; gap: 4px; }
+  .ach-cert-thumb { justify-content: center; }
+  .ach-pdf-link { justify-content: center; }
+  html:not(.pear-stage) #achievements .ach-tabs { gap: 5px; }
+  html:not(.pear-stage) #achievements .ach-tabs button { padding: 6px 8px; font-size: 12px; }
+}
+@media (hover: none) {
+  #contact .contact-finale [data-tooltip]::after { display: none; }
+  #contact .contact-finale :is(.contact-icon-link, .contact-lower button) {
+    width: 44px; height: 44px; flex-basis: 44px;
+  }
+}
+html:not(.pear-stage) #contact .contact-finale .contact-network { flex-wrap: wrap; }
+html:not(.pear-stage) .contact-end a { display: inline-flex; min-height: 44px; align-items: center; }
+@media (max-width: 560px) {
+  #contact .contact-finale .contact-network .contact-overline { flex-basis: 100%; }
+}
+/* The collection wrappers are transparent to clicks. Only the active spread owns input. */
+html.pear-stage .collection :is(.case-pair,.archive-block):not([inert]) { pointer-events: auto; }
+html.pear-stage .atlas-nav { pointer-events: none; }
+html.pear-stage .atlas-nav :is(.atlas-mark,.atlas-menu,.atlas-contact) { pointer-events: auto; }
+/* Align the orbit with the sphere in the portrait crop. */
+@media (max-aspect-ratio: 7/10) {
+  html:not(.pear-stage) #hero .atlas-art-plate { background-position: right center; }
+  html:not(.pear-stage) #hero .orbital-map {
+    width: 160svh;
+    left: auto;
+    right: -7.4svh;
+    transform: none;
+  }
+  html:not(.pear-stage) #hero .atlas-art::after {
+    background: linear-gradient(180deg, #04101d22 12%, #04101d55 32%, #04101dbd 54%, #04101dea 92%);
+  }
+  html:not(.pear-stage) #hero .atlas-garden {
+    background-image: linear-gradient(0deg,#111307d9,transparent 75%),url(/media/atlas/garden-tall.webp);
+  }
+}
+html:not(.pear-stage) .ach-grid {
+  height: min(64svh,540px);
+  align-content: start;
+  content-visibility: auto;
+}
+html:not(.pear-stage) .ach-grid:has(.ach-item:last-child:nth-child(-n+3)) {
+  height: auto;
+  content-visibility: visible;
+}
+html:not(.pear-stage) .ach-item { content-visibility: auto; contain-intrinsic-block-size: auto 54px; }
+html.pear-stage .archive-showcase-card,
+html.pear-stage .edu-plate,
+html.pear-stage .ach-oracle-card,
+html.pear-stage .ach-right { backdrop-filter: none; -webkit-backdrop-filter: none; }
+html.pear-stage .atlas-garden { animation: none; }
+html.pear-stage #hero .atlas-garden,
+html.pear-stage #hero .atlas-tend-plate,
+html.pear-stage #hero[data-hero-panel] :is(.atlas-lead,.atlas-caption,.garden-copy) { filter: none; }
+@media (max-height: 560px) and (min-width: 480px) {
+  html:not(.pear-stage) #hero .atlas-art-plate { background-position: center top; }
+  html:not(.pear-stage) #hero .orbital-map { display: none; }
+  html:not(.pear-stage) #hero .atlas-caption { align-items: center; }
+}
+@media (max-aspect-ratio: 7/10) {
+  html:not(.pear-stage) #hero .orbital-map {
+    opacity: .7;
+    mask-image: linear-gradient(#000 25%, transparent 57%);
+  }
+}
+html:not(.pear-stage) .atlas-nav .atlas-menu { min-height: 44px; }
+html:not(.pear-stage) .atlas-nav .atlas-mark { top: env(safe-area-inset-top); }
+html:not(.pear-stage) .detail.wrap { padding-top: calc(var(--atlas-rail) + env(safe-area-inset-top) + 18px); }
+#contact .contact-finale .contact-invite .flow-button { background-color: #241906; }
+/* Match the first static paint to the enhanced desktop hero. */
+@media (min-width: 1000px) and (min-height: 680px) and (pointer: fine) and (hover: hover) and (prefers-reduced-motion: no-preference) {
+  html:not(.pear-stage) #hero .atlas-lead { width: auto; top: 37.7%; }
+  html:not(.pear-stage) #hero .atlas-lead > p { max-width: none; }
+  html:not(.pear-stage) #hero .atlas-lead .ink-button { margin-top: clamp(28px,7.6vh,80px); min-height: 31px; }
+  html:not(.pear-stage) #hero .atlas-caption { top: 75%; }
+}
+html.light-motion :is(#about,#achievements,#experience,#archive,.case-pair,#beyond,.contact-finale)::after,
+html.light-motion :is(#beyond,.contact-finale)::before,
+html.light-motion .notes-sky {
+  animation: none !important;
+  transform: none !important;
+  filter: none !important;
+}
+html.light-motion :is(.depth-note,.notes-controls,.edu-plate,.archive-showcase-card,.ach-right) {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
