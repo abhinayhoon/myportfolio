@@ -2,6 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/radiohai/",
+      "destination": "https://radiohai.abhinayps.me/",
+      "permanent": true
+    },
+    {
       "source": "/radiohai/:path*",
       "destination": "https://radiohai.abhinayps.me/:path*",
       "permanent": true
