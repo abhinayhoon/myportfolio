@@ -13,7 +13,7 @@ npm test
 npm run preview
 ```
 
-Open [localhost:4173](http://localhost:4173/). The test command builds the production site and checks the motion model, route metadata and local assets. Use `npm run dev` for development. Vercel builds with `npm run build` and serves `dist`. The hosted `/radiohai/` proxy is configured in `vercel.json`.
+Open [localhost:4173](http://localhost:4173/). The test command builds the production site and checks the motion model, route metadata and local assets. Use `npm run dev` for development. Vercel builds with `npm run build` and serves `dist`. The legacy `/radiohai/` redirect is configured in `vercel.json`.
 
 ## Editing
 

@@ -2,19 +2,9 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
-      "source": "/radiohai",
-      "destination": "/radiohai/",
-      "permanent": true
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/radiohai/",
-      "destination": "https://radiohai.vercel.app/index.html"
-    },
-    {
       "source": "/radiohai/:path*",
-      "destination": "https://radiohai.vercel.app/:path*"
+      "destination": "https://radiohai.abhinayps.me/:path*",
+      "permanent": true
     }
   ],
   "framework": "vite",
